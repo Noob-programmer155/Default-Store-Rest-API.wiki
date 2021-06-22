@@ -12,10 +12,11 @@ it is a default Rest API for store management system, which contain some standar
 > load project and run it to compiler with spring boot App
 
 ## Usage
-Please use this Rest service properly to manage and monitor your store needs as you wish, you can modify it. If you difficult to modify it, you can [call me](rijal.amar29@gmail.com).
+Please use this Rest service properly to manage and monitor your store needs as you wish, you can modify it. If you difficult to modify it, you can call me at my email.
 
 ## Credits
-[Amar](rijal.amar29@gmail.com)
+**Author**: Amar
+**Email**: rijal.amar29@gmail.com
 
 ## License
 [GNU GENERAL PUBLIC LICENSE V3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)
