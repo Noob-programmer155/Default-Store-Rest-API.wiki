@@ -12,7 +12,8 @@ it is a default Rest API for store management system, which contain some standar
 > load project and run it to compiler with spring boot App
 
 ## Usage
-Please use this Rest service properly to manage and monitor your store needs as you wish, you can modify it. If you difficult to modify it, you can call me at my email.
+Please use this Rest service properly to manage and monitor your store needs as you wish. \
+use initial **username**:**_Admin_** and **password**:**_Admin_** to access this security, you can modify it. If you difficult to modify it, you can call me at my email.
 
 ## Credits
 **Author**: Amar \
