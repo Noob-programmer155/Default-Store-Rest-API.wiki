@@ -13,7 +13,7 @@ it is a default Rest API for store management system, which contain some standar
 
 ## Usage
 Please use this Rest service properly to manage and monitor your store needs as you wish. \
-use initial **username**:**_Admin_** and **password**:**_Admin_** to access this security, you can modify it. If you difficult to modify it, you can call me at my email.
+use initial **username** : **_Admin_** and **password** : **_Admin_** to access this security, you can modify it. If you difficult to modify it, you can call me at my email.
 
 ## Credits
 **Author**: Amar \
