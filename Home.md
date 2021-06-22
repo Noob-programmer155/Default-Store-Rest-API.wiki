@@ -18,6 +18,6 @@ Please use this Rest service properly to manage and monitor your store needs as 
 [Amar](rijal.amar29@gmail.com)
 
 ## License
-GNU
+[GNU GENERAL PUBLIC LICENSE V3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)
 
 
